@@ -1,0 +1,13 @@
+{
+  "appId": "com.sadianova.shotorko",
+  "appName": "Shotorko",
+  "webDir": "dist",
+  "android": {
+    "backgroundColor": "#F4F7F5"
+  },
+  "plugins": {
+    "StatusBar": {
+      "overlaysWebView": false
+    }
+  }
+}

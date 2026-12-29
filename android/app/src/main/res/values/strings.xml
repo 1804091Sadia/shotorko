@@ -1,0 +1,8 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">Shotorko</string>
+    <string name="title_activity_main">Shotorko</string>
+    <string name="package_name">com.sadianova.shotorko</string>
+    <string name="custom_url_scheme">com.sadianova.shotorko</string>
+    <string name="share_label">Check with Shotorko</string>
+</resources>

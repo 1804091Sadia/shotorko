@@ -1,0 +1,31 @@
+# dependencies & builds
+node_modules/
+dist/
+*.log
+
+# environment (secrets live in Vercel, never in git)
+.env
+.env.local
+.env.*.local
+
+# Vercel CLI link
+.vercel/
+
+# Android generated web assets & signing keys
+android/app/src/main/assets/public/
+android/app/src/main/assets/capacitor.config.json
+android/app/src/main/assets/capacitor.plugins.json
+android/capacitor-cordova-android-plugins/
+*.jks
+*.keystore
+keystore.properties
+
+# editors / OS
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+
+.vercel
+.env*
+!.env.app
