@@ -19,3 +19,7 @@
 # If you keep the line number information, uncomment this to
 # hide the original source file name.
 #-renamesourcefileattribute SourceFile
+
+# Capacitor plugins are found by annotation at runtime; keep our own plugin and bridge code.
+-keep class com.sadianova.shotorko.** { *; }
+-keep @com.getcapacitor.annotation.CapacitorPlugin class * { *; }
